@@ -853,12 +853,18 @@ impl App {
 }
 
 fn main() {
+    let icon = Arc::new(egui::IconData {
+        rgba: include_bytes!("../../assets/icon.rgba").to_vec(),
+        width: 128,
+        height: 128,
+    });
     let options = eframe::NativeOptions {
         renderer: eframe::Renderer::Glow,
         viewport: egui::ViewportBuilder::default()
             .with_inner_size([940.0, 720.0])
             .with_min_inner_size([840.0, 640.0])
-            .with_title("TVBOX助手(随缘录suiyuanlu.cn)"),
+            .with_title("TVBOX助手(随缘录suiyuanlu.cn)")
+            .with_icon(icon),
         ..Default::default()
     };
     eframe::run_native(
