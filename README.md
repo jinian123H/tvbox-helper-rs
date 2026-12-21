@@ -67,13 +67,13 @@ cargo test
 ```
 
 本地包默认输出到 exe 同级目录：`<exe目录>\tvbox\<线路名>\`（同名自动 `_2`、`_3`）。
+
 ## 相关链接
 
 - 作者博客：[随缘录](https://www.suiyuanlu.cn/)
 - 作者 GitHub：[jinian123H](https://github.com/jinian123H)
-- 同作者项目：[TVBOX 助手（Rust 重写版）](https://github.com/jinian123H/tvbox-helper-rs)
-- 站内相关：[抖音无水印解析在线工具](https://www.suiyuanlu.cn/douyintool.html) · [Typecho 抖音解析插件](https://www.suiyuanlu.cn/douyinparse-plugin.html)
-
+- 同作者项目：[抖音无水印视频下载工具 PHP 版](https://github.com/jinian123H/douyin-parse-php)
+- 站内相关：[GitHub 项目精选](https://www.suiyuanlu.cn/category/github/)
 
 ## 说明
 
