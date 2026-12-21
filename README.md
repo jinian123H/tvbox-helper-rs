@@ -73,7 +73,7 @@ cargo test
 - 作者博客：[随缘录](https://www.suiyuanlu.cn/)
 - 作者 GitHub：[jinian123H](https://github.com/jinian123H)
 - 同作者项目：[抖音无水印视频下载工具 PHP 版](https://github.com/jinian123H/douyin-parse-php)
-- 站内相关：[GitHub 项目精选](https://www.suiyuanlu.cn/category/github/)
+- 站内相关：[TVBOX 助手（Rust 重写版）介绍文章](https://www.suiyuanlu.cn/tvbox-helper.html)
 
 ## 说明
 
